@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda de Café - Productos Destacados</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- LOGIN -->
+    <div class="login-overlay" id="loginOverlay">
+        <div id="loginDiv">
+            <h4>Iniciar Sesión</h4>
+            <p id="loginMessage"></p>
+
+            <form id="loginForm">
+                <label>Usuario:</label>
+                <input type="text" id="loginUsername" required>
+
+                <label>Contraseña:</label>
+                <input type="password" id="loginPassword" required>
+
+                <button type="submit">Iniciar Sesión</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <div class="container hidden" id="mainPage">
+
+        <header>
+            <h1>Tienda de Café</h1>
+            <nav aria-label="Menú de navegación principal">
+                <ul>
+                    <li><a href="#">Inicio</a></li>
+                    <li><a href="#">Productos</a></li>
+                    <li><a href="#">Nosotros</a></li>
+                    <li><a href="#">Contacto</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <div class="slides">
+            <img src="imagenesJPG/cafeSlide.jpg" alt="imagen 1" class="img-opaca">
+        </div>
+
+        <main>
+            <section class="hero">
+                <h2>Bienvenido a la Tienda de Café</h2>
+                <p>Descubre los mejores granos y accesorios para disfrutar del café perfecto.</p>
+                <a href="#producto"><button>Explorar Productos</button></a>
+            </section>
+
+            <section class="productos-destacados">
+                <h2 id="productos-titulo">Nuestros Productos</h2>
+
+                <div class="productos-grid">
+
+                    <article class="producto">
+                        <img src="imagenesJPG/bolsaCafe1.jpg" alt="Café Arábica molido 250g">
+                        <h3>Café Decaf 250g</h3>
+                        <p>Disfruta del sabor intenso y aroma único del café Decaf.</p>
+                        <p class="precio">$450</p>
+                        <button>Añadir al Carrito</button>
+                    </article>
+
+                    <article class="producto">
+                        <img src="imagenesJPG/cafePalners.jpg" alt="Parlners 500g">
+                        <h3>Café Parlners 500g</h3>
+                        <p>Granos seleccionados para un café fuerte y con cuerpo.</p>
+                        <p class="precio">$700</p>
+                        <button>Añadir al Carrito</button>
+                    </article>
+
+                    <article class="producto">
+                        <img src="imagenesJPG/capsulas.jpg" alt="Capsulas de café">
+                        <h3>Cápsulas 10 unidades</h3>
+                        <p>Compatibles con la mayoría de las cafeteras.</p>
+                        <p class="precio">$300</p>
+                        <button>Añadir al Carrito</button>
+                    </article>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="src/js/app.js"></script>
+</body>
+</html>

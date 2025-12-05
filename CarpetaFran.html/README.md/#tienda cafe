@@ -1,0 +1,67 @@
+# Tienda de Café - Proyecto Web
+
+## Descripción
+Este proyecto es un sitio web para una tienda de café que incluye:  
+- Conexión a base de datos MySQL  
+- CRUD completo para productos  
+- Manejo de roles (`admin` y `usuario`)  
+- Frontend con HTML, CSS y JavaScript  
+- Backend en PHP con validación de sesión y permisos  
+
+El rol determina qué acciones puede realizar el usuario:  
+- `admin`: puede crear, editar y eliminar productos  
+- `usuario`: solo puede visualizar productos  
+
+---
+
+## Requisitos
+- PHP 7+  
+- MySQL / MariaDB  
+- Servidor local (XAMPP, Laragon, WAMP)  
+- Navegador moderno  
+
+---
+
+## Estructura del proyecto
+
+carpetaFran.html
+-index.hmtl
+-css
+    -h1.css
+    -roboto_Condesed.zip
+    -style.css
+-imagenesJPG
+-src
+    #js
+        -app.js
+    #Bcakend
+        -api.php
+        -conexion.php
+        -login.php
+
+---
+
+## Base de datos
+
+### Tabla `productos`
+```sql
+CREATE TABLE productos (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nombre VARCHAR(100) NOT NULL,
+    descripcion TEXT NOT NULL,
+    precio DECIMAL(10,2) NOT NULL,
+    img VARCHAR(255) NOT NULL
+);
+
+## Tabla usuarios
+CREATE TABLE usuarios (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    usuario VARCHAR(50) NOT NULL,
+    contrasena VARCHAR(255) NOT NULL,
+    rol ENUM('admin','usuario') NOT NULL
+);
+
+--  usuarios
+INSERT INTO usuarios (usuario, contrasena, rol) VALUES
+('admin','admin123','admin'),
+('usuario','user123','usuario');
